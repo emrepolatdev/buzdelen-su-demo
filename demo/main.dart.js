@@ -110494,7 +110494,7 @@ k.toString}else{k=k.h(0,"primary")
 k.toString}if(o.d)l="Sipari\u015f iptal edildi"
 else{a.D(l).toString
 l="Demo sipari\u015finiz olu\u015fturuldu"}h=t.p
-s=A.b([A.jl(!0,A.bw(A.b([new A.uc("Sipari\u015f numaras\u0131",B.b.gad(m.a.split("-")).toUpperCase(),!1,n),B.F7,new A.uc("Teslimat",m.e,!1,n),B.bO,new A.uc("\xd6deme",m.d,!1,n),B.F7,new A.uc("Toplam tutar",A.b75("tr_TR","\u20ba").il(m.f/100),!0,n)],h),B.J,B.m,B.x),B.bJ,n,B.R6,!1,n)],h)
+s=A.b([A.jl(!0,A.bw(A.b([new A.uc("Sipari\u015f numaras\u0131",m.a,!1,n),B.F7,new A.uc("Teslimat",m.e,!1,n),B.bO,new A.uc("\xd6deme",m.d,!1,n),B.F7,new A.uc("Toplam tutar",A.b75("tr_TR","\u20ba").il(m.f/100),!0,n)],h),B.J,B.m,B.x),B.bJ,n,B.R6,!1,n)],h)
 if(o.d&&m.z)B.b.N(s,A.b([B.lp,B.Ki],h))
 if(!o.d&&m.as!=null){r=m.as
 r.toString
@@ -112492,7 +112492,7 @@ case 2:return A.y(o.at(-1),r)}})
 return A.A($async$o7,r)},
 a8z(a,b){var s,r=this,q=null,p=r.cx
 if(p.a===0||r.gm6()==null||r.fy==null)return q
-s=new A.kG("H-"+r.fx++,A.vi(p,t.U_,t.S),new A.ce(Date.now(),0,!1),b,a,r.go8()-r.goY(),!1,q,q,q,!1,q,q)
+s=new A.kG("D-"+r.fx++,A.vi(p,t.U_,t.S),new A.ce(Date.now(),0,!1),b,a,r.go8()-r.goY(),!1,q,q,q,!1,q,q)
 B.b.nB(r.dx,0,s)
 r.MB()
 return s}}
@@ -121518,7 +121518,7 @@ s($,"biL","b0K",()=>A.dp("[\\s\\u00a0\\u202f().-]",!1))
 s($,"biK","b0J",()=>A.dp("^[0-9]*$",!1))
 s($,"biJ","aSi",()=>A.dp("[0-9]",!1))
 s($,"biz","b0F",()=>{var q,p,o,n,m,l,k=2026,j=null,i=A.b([],t.Vi)
-for(q=[new A.ud(["H-104",A.bS(k,11,13,9,47,0,0),"Sodexo","Hemen Teslimat"]),new A.ud(["H-103",A.bS(k,11,2,14,37,0,0),"Sodexo","Hemen Teslimat"]),new A.ud(["H-102",A.bS(k,10,19,8,55,0,0),"Vodafone Pay","\u0130leri Tarihli Sipari\u015f"]),new A.ud(["H-101",A.bS(k,10,10,15,55,0,0),"Sodexo","Hemen Teslimat"])],p=0;p<4;++p){o=q[p].a
+for(q=[new A.ud(["D-104",A.bS(k,11,13,9,47,0,0),"Sodexo","Hemen Teslimat"]),new A.ud(["D-103",A.bS(k,11,2,14,37,0,0),"Sodexo","Hemen Teslimat"]),new A.ud(["D-102",A.bS(k,10,19,8,55,0,0),"Vodafone Pay","\u0130leri Tarihli Sipari\u015f"]),new A.ud(["D-101",A.bS(k,10,10,15,55,0,0),"Sodexo","Hemen Teslimat"])],p=0;p<4;++p){o=q[p].a
 n=o[0]
 m=o[1]
 l=o[2]
